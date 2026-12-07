@@ -1,5 +1,5 @@
 name: Z2M-Automations
-version: 0.10.0
+version: 0.10.1
 slug: z2m_automations
 description: Automation designer for Zigbee2MQTT
 arch:
