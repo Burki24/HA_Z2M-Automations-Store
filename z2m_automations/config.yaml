@@ -1,5 +1,5 @@
 name: Z2M-Automations
-version: 0.10.1
+version: 0.10.2
 slug: z2m_automations
 description: Automation designer for Zigbee2MQTT
 arch:
@@ -14,4 +14,4 @@ panel_title: Z2M-Automations
 panel_icon: mdi:zigbee
 services:
   - mqtt:want
-image: ghcr.io/burki24/ha-z2m-automations
+image: ghcr.io/burki24/ha-z2m-automations-public
